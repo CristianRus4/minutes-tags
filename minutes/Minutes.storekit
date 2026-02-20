@@ -1,0 +1,295 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "3BDC9C3E",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6504206467",
+    "_developerTeamID" : "58MNB3R2Q8",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 763258028.47420895,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21530219",
+      "localizations" : [
+
+      ],
+      "name" : "3 Day Free Trial Plans",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "14.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6670157765",
+          "introductoryOffer" : {
+            "internalID" : "33C3D448",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited Access",
+              "displayName" : "Unlimited Access",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "minutes_1499_1m_3d0",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Monthly $14.99, 3-days free",
+          "subscriptionGroupID" : "21530219",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "99.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6670158055",
+          "introductoryOffer" : {
+            "internalID" : "DAA7C570",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited Access",
+              "displayName" : "Unlimited Access",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "minutes_9999_1y_3d0",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly $99.99, 3-days free",
+          "subscriptionGroupID" : "21530219",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    },
+    {
+      "id" : "21544469",
+      "localizations" : [
+
+      ],
+      "name" : "7 Day Free Trial Plans",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "14.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6711893369",
+          "introductoryOffer" : {
+            "internalID" : "8F71AB54",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited Access",
+              "displayName" : "Unlimited Access",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "minutes_1499_1m_1w0",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Monthly $14.99, 1-week free",
+          "subscriptionGroupID" : "21544469",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "99.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6711362021",
+          "introductoryOffer" : {
+            "internalID" : "45A21DD9",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited Access",
+              "displayName" : "Unlimited Access",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "minutes_9999_1y_1w0",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly $99.99, 1-week free",
+          "subscriptionGroupID" : "21544469",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    },
+    {
+      "id" : "21498267",
+      "localizations" : [
+
+      ],
+      "name" : "Pro Plans",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "14.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6504206843",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited Access",
+              "displayName" : "Unlimited Access",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "minutes_1499_1m",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Monthly $14.99",
+          "subscriptionGroupID" : "21498267",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "99.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6504206822",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited Access",
+              "displayName" : "Unlimited Access",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "minutes_9999_1y",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Yearly $99.99",
+          "subscriptionGroupID" : "21498267",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
